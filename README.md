@@ -8,6 +8,9 @@
 
 <p align="center"><a href="../../releases/latest"><b>Download for Mac</b></a><br>macOS 14 or later, Apple silicon and Intel</p>
 
+> [!NOTE]
+> **Tochnotch is still in its early stages.** You may run into inconsistencies, such as a missing cover or an animation that isn't quite right. They'll be ironed out in updates soon. If something looks off, [let me know](../../issues).
+
 ![The open player in the Glass look](images/player-glass.png)
 
 Play something and its cover and a waveform appear beside the notch. Hover for a peek, then click to open the player.
@@ -35,6 +38,12 @@ Click **TN** in the menu bar to change these:
 - **Keep Player Open:** close the player by clicking somewhere else, or as soon as your mouse leaves.
 
 ![The open player in the Clear look](images/player-clear.png)
+
+## Still being worked on
+
+- **Covers:** some songs and videos show a music note instead of their cover.
+- **Two things playing in one browser:** the pill can show one while its buttons control the other.
+- **Other Macs:** it's been tested most on a MacBook with a notch and one external display. Intel Macs, Macs without a notch and older versions of macOS have had little or no testing.
 
 ## Install
 
