@@ -54,6 +54,12 @@ Click **TN** in the menu bar to change these:
 
 **TN** appears in the menu bar. There's no Dock icon.
 
+## Updates
+
+From version 1.1, Tochnotch updates itself. It checks for a new version once a day and installs it while your Mac isn't being used. You can turn this off with **Automatic Updates** in the **TN** menu.
+
+If you have version 1.0, download the latest version once to get this.
+
 ## Questions
 
 ### Does it need any permissions?
@@ -62,7 +68,7 @@ No. It doesn't ask for Accessibility, Screen Recording or anything else.
 
 ### Does it collect anything?
 
-There's no account, tracking or analytics. When a player doesn't provide a cover, Tochnotch looks for one by sending the title, artist and album to YouTube and Apple's iTunes search. It also keeps a log on your Mac, which includes song titles and is never sent anywhere.
+There's no account, tracking or analytics. Tochnotch checks this GitHub page for a new version, unless you turn off **Automatic Updates**. When a player doesn't provide a cover, Tochnotch looks for one by sending the title, artist and album to YouTube and Apple's iTunes search. It also keeps a log on your Mac, which includes song titles and is never sent anywhere.
 
 ### Why is there a music note instead of a cover?
 
